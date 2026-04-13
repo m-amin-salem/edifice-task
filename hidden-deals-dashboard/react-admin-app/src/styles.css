@@ -1,0 +1,87 @@
+body.wp-admin #hidden-deals-admin-root {
+  margin-top: 20px;
+}
+
+.hd-dashboard {
+  max-width: 1200px;
+}
+
+.hd-card {
+  background: #ffffff;
+  border: 1px solid #dcdcde;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.hd-toolbar {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.hd-toolbar input {
+  min-width: 200px;
+  padding: 8px 10px;
+  border: 1px solid #c3c4c7;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.hd-summary {
+  margin-bottom: 12px;
+  color: #1d2327;
+}
+
+.hd-alert {
+  margin-bottom: 16px;
+  padding: 10px 12px;
+  background: #fff8e5;
+  border: 1px solid #dba617;
+  border-radius: 6px;
+  color: #7a5c00;
+}
+
+.hd-table-wrapper {
+  overflow-x: auto;
+}
+
+.hd-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.hd-table th,
+.hd-table td {
+  text-align: left;
+  padding: 12px;
+  border-bottom: 1px solid #e0e0e0;
+  vertical-align: top;
+}
+
+.hd-table th {
+  background: #f6f7f7;
+  cursor: pointer;
+  user-select: none;
+}
+
+.hd-table th:last-child {
+  cursor: default;
+}
+
+.hd-table a {
+  color: #2271b1;
+  text-decoration: none;
+}
+
+.hd-table a:hover {
+  text-decoration: underline;
+}
+
+.hd-empty {
+  text-align: center;
+  color: #666;
+  padding: 24px;
+}
